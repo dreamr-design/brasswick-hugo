@@ -1,0 +1,24 @@
+{{ define "main" }}
+<main id="main">
+  <article class="post">
+    <header class="page-hero post-hero">
+      <div class="wrap post-wrap">
+        <p class="kicker">The journal</p>
+        <h1>{{ .Title }}</h1>
+        <p class="lead">{{ .Description }}</p>
+        <p class="post-meta"><span>Brasswick Roasting Co.</span><span>{{ .Date.Format "January 2, 2006" }}</span></p>
+      </div>
+    </header>
+
+    <div class="wrap post-wrap">
+      <img class="post-lead" src="{{ printf "assets/%s" .Params.cover | relURL }}" alt="{{ .Params.alt }}" width="1200" height="720">
+
+      <div class="post-body">
+        {{ .Content }}
+      </div>
+
+      <p class="post-back"><a href="{{ "blog/" | relURL }}"><span aria-hidden="true">&larr;</span> Back to the journal</a></p>
+    </div>
+  </article>
+</main>
+{{- end }}

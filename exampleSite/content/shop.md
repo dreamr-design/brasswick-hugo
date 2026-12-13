@@ -1,0 +1,5 @@
+---
+title: "Shop coffee and subscriptions | Brasswick Roasting Co."
+description: "Four coffees from light to medium roast, $18 to $22 a bag, and two subscription boxes from $16 a bag, shipped free. Whole bean or ground to order in Tacoma."
+layout: shop
+---

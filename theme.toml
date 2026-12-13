@@ -1,0 +1,11 @@
+name = "Brasswick"
+license = "Custom, see LICENSE.md"
+licenselink = "https://dreamr-design.github.io/dreamr-web/license"
+description = "Brasswick Roasting Co., a fictional eleven-person specialty coffee roaster in an old brass foundry on the Tacoma tideflats. Its shop sells four coffees by the bag (Kiambu AA, Hambela Wamena, Finca La Loma and the Foundry Blend) and two subscription boxes (the Pair and the Bench), every one roasted on Monday on a 1962 drum named Mabel and shipped on Tuesday, whole bean or ground to order. Every bag is drawn by hand with its own label."
+homepage = "https://dreamr-design.github.io/dreamr-web"
+tags = ["coffee", "shop", "roastery", "subscription", "wholesale", "kraft", "packaging", "data-viz"]
+features = ["responsive", "forms", "ai-chat"]
+min_version = "0.128.0"
+
+[author]
+  name = "Dreamr"
