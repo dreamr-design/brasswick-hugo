@@ -6,9 +6,9 @@
 
 <!-- theme:badges -->
 <p align="center">
-  <a href="https://dreamr-design.github.io/dreamr-web/themes/coffee-roaster/preview"><img src="https://img.shields.io/badge/demo-live-b0233f" alt="demo: live"></a>
-  <a href="https://github.com/dreamr-design/coffee-roaster-hugo"><img src="https://img.shields.io/badge/format-Hugo-b0233f" alt="format: Hugo"></a>
-  <img src="https://img.shields.io/badge/version-1.0.0-b0233f" alt="version: 1.0.0">
+  <a href="https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview"><img src="https://img.shields.io/badge/demo-live-b0233f" alt="demo: live"></a>
+  <a href="https://github.com/dreamr-design/brasswick-hugo"><img src="https://img.shields.io/badge/format-Hugo-b0233f" alt="format: Hugo"></a>
+  <img src="https://img.shields.io/badge/version-0.1.0-b0233f" alt="version: 0.1.0">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-free-b0233f" alt="license: free"></a>
   <a href="https://dreamr-design.github.io/dreamr-web"><img src="https://img.shields.io/badge/more%20themes-Dreamr-b0233f" alt="more themes: Dreamr"></a>
 </p>
@@ -16,9 +16,9 @@
 
 Brasswick Roasting Co., a fictional eleven-person specialty coffee roaster in an old brass foundry on the Tacoma tideflats. Its shop sells four coffees by the bag (Kiambu AA, Hambela Wamena, Finca La Loma and the Foundry Blend) and two subscription boxes (the Pair and the Bench), every one roasted on Monday on a 1962 drum named Mabel and shipped on Tuesday, whole bean or ground to order. Every bag is drawn by hand with its own label.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/themes/coffee-roaster/preview
+Live demo: https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview
 
-Source repo: https://github.com/dreamr-design/coffee-roaster-hugo
+Source repo: https://github.com/dreamr-design/brasswick-hugo
 
 <!-- theme:callout -->
 
@@ -29,13 +29,13 @@ Source repo: https://github.com/dreamr-design/coffee-roaster-hugo
 
 ## Quick start
 
-Clone this repo into a folder named `coffee-roaster`, then preview the example site from inside it:
+Clone this repo into a folder named `brasswick`, then preview the example site from inside it:
 
 ```
 hugo server -s exampleSite --themesDir ../..
 ```
 
-Or use it in your own site: put the folder at `themes/coffee-roaster` and set `theme = "coffee-roaster"` in your `hugo.toml`. The settings live in the `[params]` table of `exampleSite/hugo.toml`; copy that table into your own config. Pages pick their layout with `layout:` in their front matter, as the files in `exampleSite/content/` do. Blog posts live in `exampleSite/content/blog/`, one HTML file per post; the section list (`layouts/blog/list.html`) pages them and `layouts/blog/single.html` shows one. Copy the `[pagination]` and `[security]` tables of `exampleSite/hugo.toml` into your own config too: Hugo builds HTML posts only where `allowContent` lets it.
+Or use it in your own site: put the folder at `themes/brasswick` and set `theme = "brasswick"` in your `hugo.toml`. The settings live in the `[params]` table of `exampleSite/hugo.toml`; copy that table into your own config. Pages pick their layout with `layout:` in their front matter, as the files in `exampleSite/content/` do. Blog posts live in `exampleSite/content/blog/`, one HTML file per post; the section list (`layouts/blog/list.html`) pages them and `layouts/blog/single.html` shows one. Copy the `[pagination]` and `[security]` tables of `exampleSite/hugo.toml` into your own config too: Hugo builds HTML posts only where `allowContent` lets it.
 
 ## Contents
 

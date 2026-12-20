@@ -1,7 +1,7 @@
 baseURL = "https://example.org/"
 languageCode = "en-us"
 title = "Brasswick Roasting Co."
-theme = "coffee-roaster"
+theme = "brasswick"
 
 [pagination]
   pagerSize = 6
